@@ -1,4 +1,4 @@
-# Lesson 01 - Variables
+# Lesson 02 - Variables
 
 # A boolean is either True or False.
 # Extremely simple primitive type.
